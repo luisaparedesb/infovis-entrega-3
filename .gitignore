@@ -1,0 +1,24 @@
+# Archivos del sistema
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Node modules (si se usa)
+node_modules/
+npm-debug.log*
+
+# Archivos temporales
+*.log
+*.tmp
+*.swp
+*~
+
+# Archivos de audio grandes (opcional - puedes comentar estas líneas si quieres incluirlos)
+# *.wav
+
+# Archivos de configuración local
+.env
+.env.local
+
